@@ -1,5 +1,7 @@
 # Closed-Loop Offline 3D Bin Packing
 
+Simulation video: [SIMULATION_OFFLINE_3D_BPP.mp4 (v1.0.0 Release)](https://github.com/thientrancdt-alt/closed-Loop-Offline-3D-BPP/releases/tag/v1.0.0)
+
 ## Setup
 
 ```bash
@@ -39,4 +41,4 @@ violations = verify_placements(placements, order, cfg)
 
 ## Simulation Video
 
-Download `SIMULATION_OFFLINE_3D_BPP.mp4` from the repository Releases page.
+Download `SIMULATION_OFFLINE_3D_BPP.mp4` (321 MB) from the [v1.0.0 Release](https://github.com/thientrancdt-alt/closed-Loop-Offline-3D-BPP/releases/tag/v1.0.0) ([direct download](https://github.com/thientrancdt-alt/closed-Loop-Offline-3D-BPP/releases/download/v1.0.0/SIMULATION_OFFLINE_3D_BPP.mp4)).
