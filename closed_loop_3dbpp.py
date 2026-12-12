@@ -124,12 +124,7 @@ def generate_benchmark(
     box_max: float = 5.0,
 ) -> np.ndarray:
     if num is None:
-        if split == "val":
-            num = 3000
-        elif n_items > 200:
-            num = 200
-        else:
-            num = 1000
+        num = 3000 if split == "val" else 1000
     seed = benchmark_seed(split, n_items, continuous)
     return generate_orders(num, n_items, continuous, seed, box_min=box_min, box_max=box_max)
 
